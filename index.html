@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Senses Reaction Test</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+  {
+    "imports": {}
+  }
+  </script>
+</head>
+<body>
+  <main class="container">
+    <h1>Senses Reaction Test</h1>
+
+    <section class="controls">
+      <p id="instructions">When the box shows a funny picture, click anywhere on the box as fast as you can. Don't click before it appears or it will count as a false start.</p>
+      <div class="buttons">
+        <button id="startBtn" class="btn">Start</button>
+        <button id="retryBtn" class="btn muted" disabled>Retry</button>
+        <button id="resetBtn" class="btn muted">Reset History</button>
+      </div>
+    </section>
+
+    <section class="game-area">
+      <div id="target" class="target" role="button" tabindex="0" aria-pressed="false" aria-label="Reaction target"></div>
+    </section>
+
+    <section class="results">
+      <div class="result-row">
+        <span>Last reaction:</span><strong id="lastResult">—</strong>
+      </div>
+      <div class="result-row">
+        <span>Average (last 5):</span><strong id="avgResult">—</strong>
+      </div>
+      <div class="history">
+        <h3>History</h3>
+        <ol id="historyList" class="history-list"></ol>
+      </div>
+    </section>
+    <footer class="footer">
+      <small>Tip: Use keyboard (Space / Enter) to register clicks for accessibility. Mobile-friendly.</small>
+    </footer>
+  </main>
+
+  <script src="script.js" type="module"></script>
+</body>
+</html>
